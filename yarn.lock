@@ -1350,10 +1350,10 @@ cross-spawn@^7.0.0, cross-spawn@^7.0.6:
     shebang-command "^2.0.0"
     which "^2.0.1"
 
-cucumber-html-reporter@^7.2.0:
-  version "7.2.0"
-  resolved "https://registry.yarnpkg.com/cucumber-html-reporter/-/cucumber-html-reporter-7.2.0.tgz#45d71ad3c9643fc4356863b2043cb1c2cd5b3d09"
-  integrity sha512-vThFFjzEUKeRiAZbWgfvjUjc3nV7kcDW1yU3bWCgHvcpc9dDIdZvaaOIqi4GxTCQzo4vgCK+8ZwbVT/4u35GeQ==
+cucumber-html-reporter@^7.2.1:
+  version "7.2.1"
+  resolved "https://registry.yarnpkg.com/cucumber-html-reporter/-/cucumber-html-reporter-7.2.1.tgz#70ea091a315fb4c086055d476295cd3cc2ad3ffd"
+  integrity sha512-MUiB6NgD9wMEt+4bPB3HryvK9pBdxoD5hCMtH9mkNgTzN8xVMWZ3g/OeUd78yX+z43jCn60lPjK9rkTiwDQI9g==
   dependencies:
     "@cucumber/cucumber" "9.1.2"
     chalk "^2.4.2"
